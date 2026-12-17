@@ -15,6 +15,6 @@
     "adaptive queries",
     "combinatorial search"
   ],
-  "version": "1.0.0",
-  "description": "Exact algorithms for identifying ordered batches from shared field queries. Includes a minimax solver, independent tuple and permutation searches, a reproducible notebook and figure, and finite checks of saturation, weighted selector costs and the equivalence of distinct and unrestricted targets."
+  "version": "1.1.0",
+  "description": "Exact algorithms for identifying ordered batches from shared field queries. Includes a minimax solver, independent tuple and permutation searches, a reproducible notebook and figure, and finite checks of saturation, weighted selector costs and the equivalence of distinct and unrestricted targets. Version 1.1.0 adds exhaustive counts for 327,891 tables, an independent-set comparison for 1,099 labelled graphs, the expanded Figure 2 and reference outputs."
 }

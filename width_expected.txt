@@ -1,0 +1,6 @@
+1 1
+2 2
+3 8
+4 64
+5 1024
+1099 graphs checked, all widths equal independence numbers.
