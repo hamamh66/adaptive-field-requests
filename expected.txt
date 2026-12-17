@@ -1,0 +1,10 @@
+shared-zero 3 1 6 2 4 3 0
+shared-zero 3 2 36 3 4 3 0
+shared-zero 3 3 216 4 4 3 0
+positive 4 1 20 2 4 4 0
+positive 4 2 400 3 4 4 0
+positive 4 3 8000 4 4 4 0
+positive 4 4 160000 4 4 4 1
+Weighted checks passed.
+448 binary table/batch checks passed.
+Tables by width minus first saturating batch size: {0: 116, 1: 98, 2: 32, 3: 1}

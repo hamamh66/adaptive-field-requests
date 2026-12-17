@@ -1,0 +1,20 @@
+{
+  "title": "Adaptive field requests: exact solvers and audits for batch identification with shared field queries",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton",
+      "orcid": "0000-0002-5320-1012"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "decision trees",
+    "test cover",
+    "adaptive queries",
+    "combinatorial search"
+  ],
+  "version": "1.0.0",
+  "description": "Exact algorithms for identifying ordered batches from shared field queries. Includes a minimax solver, independent tuple and permutation searches, a reproducible notebook and figure, and finite checks of saturation, weighted selector costs and the equivalence of distinct and unrestricted targets."
+}

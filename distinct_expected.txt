@@ -1,0 +1,2 @@
+(1, 1, 1) 896 distinct-target comparisons passed.
+(1, 2, 4) 896 distinct-target comparisons passed.
