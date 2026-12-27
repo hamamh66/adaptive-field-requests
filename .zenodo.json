@@ -1,20 +1,9 @@
 {
-  "title": "Adaptive field requests: exact solvers and audits for batch identification with shared field queries",
+  "title": "Adaptive field requests: sharp thresholds and exact algorithms for batch identification",
   "upload_type": "software",
-  "creators": [
-    {
-      "name": "Hamam, Habib",
-      "affiliation": "Université de Moncton",
-      "orcid": "0000-0002-5320-1012"
-    }
-  ],
+  "creators": [{"name":"Hamam, Habib","affiliation":"Université de Moncton","orcid":"0000-0002-5320-1012"}],
   "license": "MIT",
-  "keywords": [
-    "decision trees",
-    "test cover",
-    "adaptive queries",
-    "combinatorial search"
-  ],
-  "version": "1.1.0",
-  "description": "Exact algorithms for identifying ordered batches from shared field queries. Includes a minimax solver, independent tuple and permutation searches, a reproducible notebook and figure, and finite checks of saturation, weighted selector costs and the equivalence of distinct and unrestricted targets. Version 1.1.0 adds exhaustive counts for 327,891 tables, an independent-set comparison for 1,099 labelled graphs, the expanded Figure 2 and reference outputs."
+  "keywords": ["decision trees","adaptive queries","test cover","combinatorial search","batch identification"],
+  "version": "2.0.0",
+  "description": "Software and numerical results accompanying the research article submitted to Array, When does adaptive testing stop saving queries? Sharp thresholds and exact algorithms for batch identification. Version 2.0.0 includes backward and compressed forward solvers, set-cover policies, extremal constructions, complexity reductions, a census of 4,294,967,263 five-field binary tables, public-table and random-batch results, figure scripts and a self-contained notebook. Start in Code/ or extract Array_Supplement_S1.zip for the exact submitted supplement including the legacy solvers. The PyDataset survey inputs are obtained separately as described in the reproduction guide."
 }
